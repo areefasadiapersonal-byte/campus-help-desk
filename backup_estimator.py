@@ -30,5 +30,7 @@ print(f"Estimated time: {seconds:.2f} seconds")
 
 if free_mb < 0:
     print(f"The backup does NOT fit. You need {-free_mb:.2f} MB more.")
+elif free_mb < storage_mb * 0.10:
+    print(f"The backup fits. WARNING: low space, only {free_mb:.2f} MB left.")
 else:
     print(f"The backup fits. {free_mb:.2f} MB left.")
