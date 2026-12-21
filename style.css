@@ -1,0 +1,6 @@
+body{margin:0;font-family:"Trebuchet MS",Verdana,sans-serif;background:#f3f7f8;color:#14252b;line-height:1.6}
+header{background:#0b5563;color:#fff;padding:2rem max(1rem,calc(50% - 20rem))}
+h1{margin:0}
+main{max-width:40rem;margin:auto;padding:1rem}
+li{margin-bottom:.5rem}
+.slip{background:#fff;border:2px dashed #0b5563;padding:1rem}
